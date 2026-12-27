@@ -94,7 +94,7 @@ app/          Flask application (routes, services, templates, static)
 migrations/   SQL schema files
 scripts/      migrate.py, seed.py, create_test_db.sql
 tests/        pytest suite
-docs/         interview notes, screenshots
+
 ```
 
 ## Run with Docker (recommended, Windows and Linux)
