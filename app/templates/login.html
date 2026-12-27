@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoanLens | Sign in</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body class="auth">
+  <main class="card auth-card">
+    <h1>LoanLens</h1>
+    <p class="muted">Loan management and repayment analytics</p>
+    <p id="message" class="error" role="alert"></p>
+    <form id="auth-form" novalidate>
+      <label id="name-field" hidden>Name <input name="name" autocomplete="name" maxlength="100"></label>
+      <label>Email <input name="email" type="email" autocomplete="email" required></label>
+      <label>Password <input name="password" type="password" minlength="8" maxlength="128" required></label>
+      <button type="submit" id="submit">Log in</button>
+    </form>
+    <button type="button" id="toggle" class="link">Create an account</button>
+  </main>
+  <script type="module" src="{{ url_for('static', filename='js/login.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoanLens</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body class="shell">
+  <nav class="sidebar">
+    <strong class="brand">LoanLens</strong>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#customers">Customers</a>
+    <a href="#loans">Loans</a>
+    <span id="user-name"></span>
+    <button type="button" id="logout" class="secondary">Log out</button>
+  </nav>
+  <main id="view"></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="dialog"></dialog>
+  <script type="module" src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
